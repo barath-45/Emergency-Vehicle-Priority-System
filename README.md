@@ -1,16 +1,37 @@
-<<<<<<< HEAD
-# Emergency Vehicle Priority System
+# 🚨 Emergency Vehicle Priority System
 
-Arduino based traffic control system using RF communication.
+## 📌 Project Overview
+This project is designed to give priority passage to emergency vehicles like ambulances by optimizing traffic signal control using smart system logic.
 
-## Components
-- Arduino UNO
-- HT12E
-- HT12D
-- RF Module
-- Servo Motor
-- Buzzer
-=======
-# Emergency-Vehicle-Priority-System
-Arduino Based Emergency Vehicle Priority System Using RF Module
->>>>>>> decf1665d653b4041d054328f01a92d6e66e3bc8
+## ⚙️ Features
+- Detects emergency vehicles
+- Prioritizes signal control
+- Reduces traffic delay for emergency cases
+- Smart decision-making system
+
+## 🛠️ Technologies Used
+- Python / C / Arduino / IoT (edit based on your project)
+- Sensors (if used)
+- Microcontroller (if used)
+
+## 📂 Project Structure
+- Source Code
+- Documentation
+- Hardware Setup (if any)
+
+## 🚀 How to Run
+1. Clone the repository
+2. Install required dependencies
+3. Run the main file
+
+## 👨‍💻 Author
+Barath T E
+Mohammad Ajmal M
+GuruPrasath M
+
+## 📸 Output
+
+
+
+
+
